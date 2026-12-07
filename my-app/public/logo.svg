@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="nfBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E23744" />
+      <stop offset="100%" stop-color="#C81E2B" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#nfBg)" />
+  <!-- Cloche / Food Dome -->
+  <path
+    d="M17 37C17 28.7157 23.7157 22 32 22C40.2843 22 47 28.7157 47 37H17Z"
+    fill="#FFFFFF"
+  />
+  <!-- Cloche Top Knob -->
+  <circle cx="32" cy="18.5" r="2.8" fill="#FFFFFF" />
+  <!-- Serving Plate Base -->
+  <rect x="13" y="40" width="38" height="4" rx="2" fill="#FFFFFF" />
+  <!-- Subtle Smile / Bowl Accent inside Cloche -->
+  <path
+    d="M25 31.5C26.8 28.6 29.3 27.2 32 27.2"
+    stroke="#E23744"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+</svg>

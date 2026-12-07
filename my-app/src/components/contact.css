@@ -1,0 +1,141 @@
+.contact-container {
+  min-height: 80vh;
+  padding: 50px 8%;
+  background-color: #f8f8f8;
+  font-family: inherit;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.contact-header h1 {
+  font-size: 36px;
+  color: #1c1c1c;
+  margin: 0 0 10px;
+}
+
+.contact-header p {
+  color: #696969;
+  font-size: 16px;
+  margin: 0;
+}
+
+.contact-content {
+  display: flex;
+  gap: 32px;
+  max-width: 1080px;
+  margin: auto;
+  align-items: stretch;
+}
+
+.contact-info,
+.contact-form {
+  flex: 1;
+  padding: 34px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #eaeaea;
+  box-shadow: 0 4px 18px rgba(28, 28, 28, 0.05);
+}
+
+.contact-info h2,
+.contact-form h2 {
+  color: #1c1c1c;
+  margin: 0 0 18px;
+}
+
+.contact-info > p {
+  color: #696969;
+  line-height: 1.7;
+  margin: 0 0 28px;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.info-item span {
+  font-size: 24px;
+  background: #fff5f6;
+  border: 1px solid #fadbd8;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.info-item h3 {
+  font-size: 16px;
+  color: #1c1c1c;
+  margin: 0 0 4px;
+}
+
+.info-item p {
+  font-size: 14px;
+  color: #696969;
+  margin: 0;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  font-family: inherit;
+  color: #1c1c1c;
+  box-sizing: border-box;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #e23744;
+  box-shadow: 0 0 0 3px rgba(226, 55, 68, 0.1);
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #e23744;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.18s ease;
+}
+
+.contact-form button:hover {
+  background: #cb202d;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+  }
+
+  .contact-header h1 {
+    font-size: 28px;
+  }
+
+  .contact-container {
+    padding: 35px 5%;
+  }
+}
