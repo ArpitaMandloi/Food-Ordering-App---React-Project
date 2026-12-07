@@ -2,6 +2,8 @@
 
 A modern React food ordering web application styled with a clean Zomato-inspired interface. Browse restaurants, filter top-rated spots, search dishes across categorized menus, manage your cart with Redux Toolkit, and place orders.
 
+**Live Demo:** [https://namaste-food-khaki.vercel.app](https://namaste-food-khaki.vercel.app)
+
 ---
 
 ## Screenshots
